@@ -1,0 +1,155 @@
+nav {
+  height: fit-content;
+  width: auto;
+  display: flex;
+  background: paleturquoise;
+  border-radius: 5px;
+  justify-content: space-between;
+
+  p {
+    padding-left: 50px;
+  }
+
+  ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    padding-right: 50px;
+
+    l1 {}
+
+  }
+}
+
+.search-space {
+  background-color: bisque;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+
+  .search-space-items {
+    height: fit-content;
+
+  }
+}
+
+.grid-parent {
+  display: flex;
+  justify-content: center;
+
+  .grid-child {
+
+    display: grid;
+    background-color: aliceblue;
+    height: 400px;
+    width: 1000px;
+    gap: 2px;
+    padding: 1rem;
+    border: 1px solid black;
+    box-sizing: border-box;
+    padding-left: 5rem;
+    padding-right: 5rem;
+
+
+    // grid-template-columns: repeat(12, [col-start] 1fr);
+
+    .grid-items {
+      // grid-column: col-start / span 12;
+    }
+
+    #grid-upper-box {
+
+      border: 0.5px solid black;
+      grid-column-start: 1;
+      grid-column-end: 9;
+      text-align: center;
+      // grid-area: hd;
+
+    }
+
+    #grid-left-box {
+      border: 0.5px solid black;
+      grid-column-start: 1;
+      grid-row-start: 2;
+      grid-row-end: 6;
+    }
+
+    #grid-middle-1 {
+      border: 0.5px solid black;
+      grid-column-start: 2;
+      grid-column-end: 4;
+      grid-row-start: 2;
+      grid-row-end: 4;
+    }
+
+    #grid-middle-2 {
+      border: 0.5px solid black;
+      grid-column-start: 4;
+      grid-column-end: 7;
+      grid-row-start: 2;
+      grid-row-end: 4;
+    }
+
+    #grid-middle-3 {
+      border: 0.5px solid black;
+      grid-column-start: 7;
+      grid-column-end: 9;
+      grid-row-start: 2;
+      grid-row-end: 4;
+    }
+
+    #grid-lower-mid-1 {
+      border: 0.5px solid black;
+      grid-column-start: 2;
+      grid-column-end: 9;
+    }
+
+    #grid-lower-mid-2 {
+      border: 0.5px solid black;
+      grid-column-start: 2;
+      grid-column-end: 9;
+    }
+
+    #grid-lower-box {
+      border: 0.5px solid black;
+      grid-column-start: 1;
+      grid-column-end: 9;
+      text-align: center;
+    }
+  }
+}
+
+.pager {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 5px;
+
+  .page-chager {
+    background-color: aquamarine;
+  }
+}
+
+//footer part
+footer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-div-1 {
+  width: 300px;
+
+  p {}
+}
+
+.footer-div-2 {
+  .footer-div-2-head {
+    display: flex;
+    justify-content: space-between;
+  }
+}
